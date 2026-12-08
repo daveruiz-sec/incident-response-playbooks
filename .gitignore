@@ -1,0 +1,7 @@
+# Real incident records never belong in a public repo
+incidents/
+*.log
+.env
+.DS_Store
+__pycache__/
+.pytest_cache/
