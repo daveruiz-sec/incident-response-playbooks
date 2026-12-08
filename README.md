@@ -29,7 +29,7 @@ communicate → prevent recurrence**, with checkboxes so it can be used live dur
 
 | Script | What it does | Safety |
 |---|---|---|
-| [`scripts/triage-access-key.sh`](scripts/triage-access-key.sh) | Collects last-used info, owner permissions and recent CloudTrail activity for an access key | Read-only AWS calls |
+| [`scripts/triage-access-key.sh`](scripts/triage-access-key.sh) | Collects last-used info, owner permissions and recent CloudTrail activity for an access key | Read-only AWS calls; writes git-ignored `triage/` |
 | [`scripts/contain-access-key.sh`](scripts/contain-access-key.sh) | Deactivates the key and attaches a deny-all quarantine policy to the user | **Dry-run by default**; `--apply` to act |
 | [`scripts/new-incident.sh`](scripts/new-incident.sh) | Creates a timestamped incident record from the template | Writes to git-ignored `incidents/` |
 
@@ -49,8 +49,8 @@ python tests/check_links.py    # no broken relative links
 
 ## Using these for real
 
-Keep real incident records out of this repository (the `incidents/` folder is git-ignored). Review each step against
-your own environment, legal obligations and tooling before relying on it.
+Keep real incident records and triage evidence out of this repository (`incidents/` and `triage/` are git-ignored).
+Review each step against your own environment, legal obligations and tooling before relying on it.
 
 ## License
 

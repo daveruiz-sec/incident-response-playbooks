@@ -1,5 +1,7 @@
-# Real incident records never belong in a public repo
+# Real incident records and triage evidence never belong in a public repo
 incidents/
+triage/
+/triage-*/
 *.log
 .env
 .DS_Store
